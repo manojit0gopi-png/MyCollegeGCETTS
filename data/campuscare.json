@@ -1,0 +1,358 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "campusId": "ADM-001",
+      "email": "admin@campuscare.edu",
+      "name": "Dr. Ananya Menon",
+      "passwordHash": "$2b$10$daWOywZjDdrLS.fVG/A9AuXOi4yxhoDr3bdSlrJzzEhv3IdMSET6m",
+      "role": "admin",
+      "departmentId": "dept-safety",
+      "departmentName": "Campus Administration",
+      "phone": "+1-555-0101",
+      "active": true,
+      "createdAt": "2026-10-21T17:04:12.409Z"
+    },
+    {
+      "id": "usr-student-1",
+      "campusId": "STU-2026-101",
+      "email": "aarav.sharma@campuscare.edu",
+      "name": "Aarav Sharma",
+      "passwordHash": "$2b$10$daWOywZjDdrLS.fVG/A9AuXOi4yxhoDr3bdSlrJzzEhv3IdMSET6m",
+      "role": "student",
+      "departmentName": "B.Tech Computer Science",
+      "phone": "+1-555-0142",
+      "active": true,
+      "createdAt": "2026-10-26T17:04:12.409Z"
+    },
+    {
+      "id": "usr-teacher-1",
+      "campusId": "FAC-204",
+      "email": "priya.iyer@campuscare.edu",
+      "name": "Prof. Priya Iyer",
+      "passwordHash": "$2b$10$daWOywZjDdrLS.fVG/A9AuXOi4yxhoDr3bdSlrJzzEhv3IdMSET6m",
+      "role": "teacher",
+      "departmentName": "Electronics & Robotics",
+      "phone": "+1-555-0155",
+      "active": true,
+      "createdAt": "2026-10-24T15:04:12.409Z"
+    },
+    {
+      "id": "usr-staff-1",
+      "campusId": "STF-109",
+      "email": "vikram.joshi@campuscare.edu",
+      "name": "Vikram Joshi",
+      "passwordHash": "$2b$10$daWOywZjDdrLS.fVG/A9AuXOi4yxhoDr3bdSlrJzzEhv3IdMSET6m",
+      "role": "staff",
+      "departmentName": "Central Library Office",
+      "phone": "+1-555-0168",
+      "active": true,
+      "createdAt": "2026-10-30T21:04:12.409Z"
+    },
+    {
+      "id": "usr-worker-1",
+      "campusId": "WRK-012",
+      "email": "ramesh.verma@campuscare.edu",
+      "name": "Ramesh Verma",
+      "passwordHash": "$2b$10$daWOywZjDdrLS.fVG/A9AuXOi4yxhoDr3bdSlrJzzEhv3IdMSET6m",
+      "role": "worker",
+      "departmentId": "dept-elec",
+      "departmentName": "Electrical & HVAC Services",
+      "phone": "+1-555-0181",
+      "active": true,
+      "createdAt": "2026-10-23T09:04:12.409Z"
+    },
+    {
+      "id": "usr-worker-2",
+      "campusId": "WRK-018",
+      "email": "deepak.patel@campuscare.edu",
+      "name": "Deepak Patel",
+      "passwordHash": "$2b$10$daWOywZjDdrLS.fVG/A9AuXOi4yxhoDr3bdSlrJzzEhv3IdMSET6m",
+      "role": "worker",
+      "departmentId": "dept-it",
+      "departmentName": "Campus IT & Networking",
+      "phone": "+1-555-0189",
+      "active": true,
+      "createdAt": "2026-10-23T09:04:12.409Z"
+    },
+    {
+      "id": "usr-worker-3",
+      "campusId": "WRK-025",
+      "email": "sunita.rao@campuscare.edu",
+      "name": "Sunita Rao",
+      "passwordHash": "$2b$10$daWOywZjDdrLS.fVG/A9AuXOi4yxhoDr3bdSlrJzzEhv3IdMSET6m",
+      "role": "worker",
+      "departmentId": "dept-plumb",
+      "departmentName": "Plumbing & Water Supply",
+      "phone": "+1-555-0194",
+      "active": true,
+      "createdAt": "2026-10-23T09:04:12.409Z"
+    },
+    {
+      "id": "usr-1795195100191-2k3i",
+      "campusId": "11000225036",
+      "email": "manojit0gopi@gmail.com",
+      "name": "Manojit Maity",
+      "passwordHash": "$2b$10$2zXKxgqlxBiADYXpr06tQ.EIgxyfQ3OXa8mBC8f78k.wg9GFE25j.",
+      "role": "student",
+      "departmentName": "B.Tech in Information Technology",
+      "phone": "6295008414",
+      "active": true,
+      "createdAt": "2026-11-20T17:18:20.310Z"
+    },
+    {
+      "id": "usr-1795198337487-6j8h",
+      "campusId": "ADM-102",
+      "email": "manojitmaity616@gmail.com",
+      "name": "Rajat",
+      "passwordHash": "$2b$10$n5KR/11JHWqlFVqQkXKc9OL/OvDlfeqlQRuEVUVnwfU/gdmT9tlA2",
+      "role": "admin",
+      "departmentId": null,
+      "departmentName": "Administration building",
+      "phone": "6295008414",
+      "active": true,
+      "createdAt": "2026-11-20T18:12:17.626Z"
+    }
+  ],
+  "complaints": [],
+  "sensitiveReporterVault": [],
+  "complaintHistory": [],
+  "notifications": [],
+  "departments": [
+    {
+      "id": "dept-elec",
+      "name": "Electrical & HVAC Services",
+      "code": "ELEC",
+      "leadName": "R. Subramanian",
+      "categoriesHandled": [
+        "Electrical"
+      ]
+    },
+    {
+      "id": "dept-plumb",
+      "name": "Plumbing & Water Supply",
+      "code": "PLMB",
+      "leadName": "K. Deshmukh",
+      "categoriesHandled": [
+        "Plumbing",
+        "Washroom"
+      ]
+    },
+    {
+      "id": "dept-infra",
+      "name": "Civil & Campus Infrastructure",
+      "code": "INFR",
+      "leadName": "M. Fernandez",
+      "categoriesHandled": [
+        "Infrastructure",
+        "Other"
+      ]
+    },
+    {
+      "id": "dept-it",
+      "name": "Campus IT & Networking",
+      "code": "ITNS",
+      "leadName": "S. Kulkarni",
+      "categoriesHandled": [
+        "Internet and IT",
+        "Laboratory Equipment"
+      ]
+    },
+    {
+      "id": "dept-sanitation",
+      "name": "Housekeeping & Sanitation",
+      "code": "SANI",
+      "leadName": "P. Nair",
+      "categoriesHandled": [
+        "Cleanliness",
+        "Washroom"
+      ]
+    },
+    {
+      "id": "dept-safety",
+      "name": "Campus Safety & Proctor Cell",
+      "code": "SAFE",
+      "leadName": "Dr. A. Menon",
+      "categoriesHandled": [
+        "Ragging and Harassment",
+        "Safety"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc-block-a-204",
+      "name": "Academic Block A · Lecture Hall 204",
+      "type": "Classroom",
+      "buildingName": "Academic Block A",
+      "floor": "Floor 2",
+      "roomCode": "Room 204",
+      "mapX": 22,
+      "mapY": 36,
+      "description": "Main undergraduate computer science lecture theater",
+      "qrCodeId": "qr-block-a-204"
+    },
+    {
+      "id": "loc-eng-lab-301",
+      "name": "Engineering Wing · Embedded Systems Lab 301",
+      "type": "Laboratory",
+      "buildingName": "Science & Engineering Wing",
+      "floor": "Floor 3",
+      "roomCode": "Lab 301",
+      "mapX": 46,
+      "mapY": 28,
+      "description": "Hardware workstations, oscilloscopes, and embedded boards",
+      "qrCodeId": "qr-eng-lab-301"
+    },
+    {
+      "id": "loc-library-1",
+      "name": "Central Library · Reading Hall West",
+      "type": "Library",
+      "buildingName": "Central Library",
+      "floor": "Floor 1",
+      "roomCode": "West Wing",
+      "mapX": 74,
+      "mapY": 35,
+      "description": "Quiet study hall and digital catalog kiosks",
+      "qrCodeId": "qr-library-1"
+    },
+    {
+      "id": "loc-canteen-main",
+      "name": "Student Union & Canteen · Dining Court",
+      "type": "Canteen",
+      "buildingName": "Student Union & Canteen",
+      "floor": "Ground Floor",
+      "roomCode": "Dining Hall",
+      "mapX": 77,
+      "mapY": 62,
+      "description": "Main campus cafeteria and drinking water dispensers",
+      "qrCodeId": "qr-canteen-main"
+    },
+    {
+      "id": "loc-hostel-north-w2",
+      "name": "North Hostel · Floor 2 Washroom Wing",
+      "type": "Washroom",
+      "buildingName": "North Hostel",
+      "floor": "Floor 2",
+      "roomCode": "Washroom B",
+      "mapX": 28,
+      "mapY": 74,
+      "description": "Student residential block washroom and shower facility",
+      "qrCodeId": "qr-hostel-north-w2"
+    },
+    {
+      "id": "loc-admin-gate",
+      "name": "Administration Block · Main Courtyard",
+      "type": "Building",
+      "buildingName": "Administration Block",
+      "floor": "Ground Floor",
+      "roomCode": "East Entrance",
+      "mapX": 52,
+      "mapY": 64,
+      "description": "Campus security checkpoint and student helpdesk",
+      "qrCodeId": "qr-admin-gate"
+    }
+  ],
+  "assignments": [],
+  "qrCodes": [
+    {
+      "id": "qr-block-a-204",
+      "code": "CC-QR-ROOM204",
+      "locationId": "loc-block-a-204",
+      "locationLabel": "Academic Block A · Lecture Hall 204",
+      "buildingName": "Academic Block A",
+      "floor": "Floor 2",
+      "roomCode": "Room 204",
+      "payloadUrl": "?reportLocation=loc-block-a-204",
+      "scanCount": 3,
+      "createdAt": "2026-11-04T01:04:12.409Z"
+    },
+    {
+      "id": "qr-eng-lab-301",
+      "code": "CC-QR-LAB301",
+      "locationId": "loc-eng-lab-301",
+      "locationLabel": "Engineering Wing · Embedded Systems Lab 301",
+      "buildingName": "Science & Engineering Wing",
+      "floor": "Floor 3",
+      "roomCode": "Lab 301",
+      "payloadUrl": "?reportLocation=loc-eng-lab-301",
+      "scanCount": 8,
+      "createdAt": "2026-11-04T01:04:12.409Z"
+    },
+    {
+      "id": "qr-library-1",
+      "code": "CC-QR-WESTWING",
+      "locationId": "loc-library-1",
+      "locationLabel": "Central Library · Reading Hall West",
+      "buildingName": "Central Library",
+      "floor": "Floor 1",
+      "roomCode": "West Wing",
+      "payloadUrl": "?reportLocation=loc-library-1",
+      "scanCount": 6,
+      "createdAt": "2026-11-04T01:04:12.409Z"
+    },
+    {
+      "id": "qr-canteen-main",
+      "code": "CC-QR-DININGHALL",
+      "locationId": "loc-canteen-main",
+      "locationLabel": "Student Union & Canteen · Dining Court",
+      "buildingName": "Student Union & Canteen",
+      "floor": "Ground Floor",
+      "roomCode": "Dining Hall",
+      "payloadUrl": "?reportLocation=loc-canteen-main",
+      "scanCount": 7,
+      "createdAt": "2026-11-04T01:04:12.409Z"
+    },
+    {
+      "id": "qr-hostel-north-w2",
+      "code": "CC-QR-WASHROOMB",
+      "locationId": "loc-hostel-north-w2",
+      "locationLabel": "North Hostel · Floor 2 Washroom Wing",
+      "buildingName": "North Hostel",
+      "floor": "Floor 2",
+      "roomCode": "Washroom B",
+      "payloadUrl": "?reportLocation=loc-hostel-north-w2",
+      "scanCount": 2,
+      "createdAt": "2026-11-04T01:04:12.409Z"
+    },
+    {
+      "id": "qr-admin-gate",
+      "code": "CC-QR-EASTENTRANCE",
+      "locationId": "loc-admin-gate",
+      "locationLabel": "Administration Block · Main Courtyard",
+      "buildingName": "Administration Block",
+      "floor": "Ground Floor",
+      "roomCode": "East Entrance",
+      "payloadUrl": "?reportLocation=loc-admin-gate",
+      "scanCount": 4,
+      "createdAt": "2026-11-04T01:04:12.409Z"
+    }
+  ],
+  "systemSettings": {
+    "deadlines": {
+      "High": 24,
+      "Medium": 72,
+      "Low": 168
+    },
+    "autoEscalationEnabled": true,
+    "lastEscalationCheckAt": "2026-11-27T16:40:49.087Z",
+    "campusImages": {
+      "heroImageUrl": "/assets/aistudio/image_7a991933.png",
+      "facilityImageUrl": "/assets/aistudio/image_1cc27d78.png"
+    }
+  },
+  "auditLogs": [
+    {
+      "id": "aud-1795198337626-kp92",
+      "actorId": "usr-1795198337487-6j8h",
+      "actorName": "Rajat",
+      "actorRole": "admin",
+      "action": "REGISTER_ACCOUNT",
+      "targetType": "user",
+      "targetId": "usr-1795198337487-6j8h",
+      "details": "Registered admin account ADM-102 (Rajat)",
+      "timestamp": "2026-11-20T18:12:17.626Z"
+    }
+  ],
+  "complaintSequence": 0
+}

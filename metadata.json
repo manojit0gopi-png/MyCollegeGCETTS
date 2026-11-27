@@ -1,0 +1,6 @@
+{
+  "name": "CampusCare",
+  "description": "Smart College Complaint & Issue Management System for reporting, triaging, assigning, tracking, and resolving campus problems with AI assistance, interactive campus maps, QR location tagging, and SLA escalation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
